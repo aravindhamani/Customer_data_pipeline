@@ -1,0 +1,1 @@
+Place the original marketing_campaign.csv file in this folder before running the project.
